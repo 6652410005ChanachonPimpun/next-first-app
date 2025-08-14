@@ -1,0 +1,13 @@
+import React from 'react'
+
+export default function Page() {
+  return (
+    <div>
+        <h1 className='text-2xl text-center font-bold text-green-700'>
+            คณะนิติศาสตร์ Page
+        </h1>
+        <hr />
+        <p className='text-center'>ยินดีต้อนรับสู่คณะ Law</p>
+    </div>
+  )
+}
